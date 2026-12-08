@@ -29,3 +29,31 @@ expenses = [
 ]
 
 # Write your solution below
+
+def show_expenses(expenses):
+    for i, expense in enumerate(expenses, start=1):
+        print(i, expense["category"], expense["amount"])
+
+
+def calculate_total(expenses):
+    total = 0
+    for expense in expenses:
+        total = total + expense["amount"]
+    return total
+
+
+def highest_expense(expenses):
+    highest = expenses[0]
+    for expense in expenses:
+        if expense["amount"] > highest["amount"]:
+            highest = expense
+    return highest
+
+
+show_expenses(expenses)
+
+total = calculate_total(expenses)
+print(f"Total Expense: Rp{total}")
+
+highest = highest_expense(expenses)
+print(f"Highest Expense: {highest['category']} Rp{highest['amount']}")
