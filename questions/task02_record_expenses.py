@@ -30,11 +30,18 @@ expenses = []
 for i in range(5):
     print(f"Enter details for expense {i + 1}:")
     category = input("Category: ")
-    amount = int(input("Amount (IDR): "))
+    amount_text = input("Amount (IDR): ")
+
+    # tambahan di luar soal: minta ulang kalau bukan angka bulat
+    while not amount_text.isdecimal():
+        print("Amount must be a whole number.")
+        amount_text = input("Amount (IDR): ")
+
+    amount = int(amount_text)
 
     expense = {
         "category": category,
-        "amount (IDR)": amount
+        "amount": amount
     }
     expenses.append(expense)
 
