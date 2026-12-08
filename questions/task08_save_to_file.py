@@ -35,3 +35,10 @@ expenses = [
 ]
 
 # Write your solution below
+
+# jalankan dari folder utama repo supaya path data/ ketemu
+with open("data/expenses.txt", "w") as file:
+    for expense in expenses:
+        file.write(f"{expense['category']},{expense['amount']}\n")
+
+print("Expenses successfully saved.")
