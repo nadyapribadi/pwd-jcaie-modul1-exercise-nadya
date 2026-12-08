@@ -24,3 +24,20 @@ expenses = [
 """
 
 # Write your solution below
+
+expenses = []
+
+for i in range(5):
+    print(f"Enter details for expense {i + 1}:")
+    category = input("Category: ")
+    amount = int(input("Amount (IDR): "))
+
+    expense = {
+        "category": category,
+        "amount (IDR)": amount
+    }
+    expenses.append(expense)
+
+print("\nRecorded Expenses:")
+for expense in expenses:
+    print(f"Category: {expense['category']}, Amount (IDR): {expense['amount']}")
