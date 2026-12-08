@@ -29,3 +29,8 @@ expenses = [
 ]
 
 # Write your solution below
+
+print("No Category Amount")
+print()
+for i, expense in enumerate(expenses, start=1):
+    print(i, expense["category"], expense["amount"])
